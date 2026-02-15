@@ -8,9 +8,7 @@ This portfolio showcases my skills, projects, and certifications as an aspiring 
 
 # Live Demo
 
-https://miheeroak.github.io/oibsip-portfolio/
-
-
+https://miheeroak.github.io/Portfolio/
 
 # About Me
 
